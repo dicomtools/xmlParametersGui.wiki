@@ -2,4 +2,4 @@ TriDFusion (3DF) is MATLAB based software platform for Multi-Modality & Multidim
 
 **Installing**
 
-* [Source Code (requires Matlab license)](https://github.com/dicomtools/TriDFusion/wiki/Source-code-version-of-TriDFusion-(3DF))
+* [Source Code (requires Matlab license)](https://github.com/dicomtools/xmlParametersGui/wiki/Source-code-version-of-xmlParametersGui)

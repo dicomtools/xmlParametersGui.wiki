@@ -8,4 +8,4 @@ After downloading the "main" branch to (say) /home/.../.../xmlParametersGui_from
 
 Fire up Matlab. Go to Home --> Set Path. Set the path to "Default". Add /home/.../.../xmlParametersGui_from_gitHub/ with sub-directories to the Matlab path.
 
-To use xmlParametersGui Graphical User Interface, type xmlParametersGui('-p params.xml') in Matlab command window.
+To use xmlParametersGui Graphical User Interface, type xmlParametersGui('-pparams.xml') in Matlab command window.
